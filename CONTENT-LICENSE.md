@@ -8,7 +8,7 @@
 
 **Copyright Notice:** © 2026 Aai. All rights reserved where applicable.
 
-**Last updated:** 2026-11-08
+**Last updated:** 2027-01-01
 
 **Public attribution:** Aai is the creator's personal public pen name and copyright attribution, not a separate legal entity.
 
@@ -62,15 +62,15 @@ The current fictional-content statement and the rules for distinguishing fiction
 
 The project name "Able-Tach-Website," the website name "Tianyuan Research Institute" (田园研究所), and associated logos, icons, and other identifying brand assets are not automatically licensed under GPL-3.0-only.
 
-Permission to use the source code does not imply permission to use these names or assets in a way that suggests official affiliation, endorsement, or authorization.
+The maintainer has expressly confirmed that others may use the project and website names and the associated logo, icon, and brand-identifying materials. This permission is separate from the GPL-3.0-only source-code license. The detailed conditions of this brand-use permission have not yet been specified, including any rules for commercial exploitation, modification, sublicensing, standalone redistribution, attribution, or duration; those permissions should not be inferred beyond what the maintainer has expressly confirmed. Use must not falsely imply official affiliation, endorsement, approval, or authorization.
 
-Any applicable trademark or other rights remain unaffected by the source code license.
+Any applicable trademark or other rights remain unaffected by the source code license. This notice records the maintainer's permission but does not claim that the name or logo is registered as a trademark or resolve every question of ownership under applicable law.
 
 ## 5. Third-Party Materials
 
 The current browser-facing site does not load externally hosted fonts, JavaScript libraries, CSS frameworks, or remote image assets. The GitHub Actions workflow currently references two third-party workflow dependencies: `actions/checkout@v4` and `actions/setup-python@v5`. They are not part of the website's runtime code; their upstream projects identify them as MIT-licensed, and their respective upstream license texts and notices apply.
 
-The repository also contains seven local image files. Their filenames, hashes, apparent project usage, and provenance status are listed in [`ASSET-SOURCES.md`](ASSET-SOURCES.md). The project maintainer has confirmed that all seven images are AI-generated, and the generation service used for each is recorded in that register. The generation dates, the service terms in effect at the time of generation, and the rights status of prompts or reference inputs are not currently recorded. Do not infer exclusive copyright or unrestricted reuse permission from AI generation or from the files' presence in the repository; verify the applicable service terms and rights before reuse.
+The repository contains six local AI-generated images. Their filenames, hashes, uses, generation services, and available provenance details are listed in [`ASSET-SOURCES.md`](ASSET-SOURCES.md). The maintainer supplied the prompt and a date of October 17 (year not confirmed) for `hero1.png`. The original prompt for `time-matter-model-cover.png` has been recovered from its saved generation record, and the recovered image record has the same SHA-256 value as the repository file. Generation dates for the other images, the service terms in effect at generation time, and the rights status of reference inputs remain unverified. Do not infer exclusive copyright or unrestricted reuse permission from AI generation or from a file's presence in the repository; verify the applicable service terms and rights before reuse.
 
 ## 6. Default Permission and Individual Notices
 
@@ -119,7 +119,7 @@ For project information, see [`README.md`](README.md) or [`README.zh-CN.md`](REA
 
 **版权声明：** © 2026 Aai。在适用法律允许的范围内保留相关权利。
 
-**最后更新日期：** 2026年11月8日
+**最后更新日期：** 2027年1月1日
 
 “Aai”是创作者本人使用的公开笔名及公开版权署名，并非独立法人或其他法律实体。“田园研究所”仅为网站名称。
 
@@ -161,15 +161,15 @@ Papers and Achievements/articles.json 中的元数据用于生成已发布的 HT
 
 项目名称 Able-Tach-Website、网站名称 田园研究所（Tianyuan Research Institute），以及相关 Logo、图标和其他品牌识别素材，不会自动纳入 GPL-3.0-only 授权范围。
 
-获得程序代码的使用权，并不意味着可以用可能使他人误认为存在官方关联、认可、背书或授权的方式使用上述名称或素材。
+维护者已明确确认，允许他人使用项目名称、网站名称以及相关 Logo、图标和品牌识别素材。该许可独立于 GPL-3.0-only 程序代码许可证。该品牌使用许可的详细条件尚未另行明确，包括商业使用、修改、再许可、单独再分发、署名要求及许可期限；不得将维护者尚未明确确认的条件或权限自行推定为已获授予。使用时不得虚假暗示存在官方关联、认可、背书、批准或授权。
 
-适用的商标权及其他权利不受程序代码许可证影响。
+适用的商标权及其他权利不受程序代码许可证影响。本说明记录维护者已经作出的许可确认，但不主张相关名称或图标已经注册为商标，也不对适用法律下的所有权问题作出最终认定。
 
 ## 五、第三方材料
 
 当前网站前端没有加载外部托管字体、JavaScript 库、CSS 框架或远程图片资源。GitHub Actions 工作流目前引用两项第三方工作流依赖：`actions/checkout@v4` 和 `actions/setup-python@v5`。它们不是网站运行时程序代码；其上游项目声明采用 MIT 许可证，并分别适用其上游许可证文本及声明。
 
-仓库还包含七张本地图片。文件名、哈希值、从项目引用位置判断的用途以及来源核实状态列于 [`ASSET-SOURCES.md`](ASSET-SOURCES.md)。项目维护者已确认七张图片均为 AI 生成，该清单也逐张记录了所用生成服务；但生成日期、生成时适用的服务条款，以及提示词或参考输入的权利状态尚未记录。不得仅因图片为 AI 生成或存在于仓库中，就推定项目享有排他性版权或不受限制的再利用许可；使用前应核实适用的服务条款与权利状态。
+仓库包含六张 AI 生成图片。文件名、哈希值、项目用途、生成服务及现有来源记录列于 [`ASSET-SOURCES.md`](ASSET-SOURCES.md)。维护者提供了 `hero1.png` 的提示词，并确认其生成日期为 10 月 17 日（年份尚未确认）。`time-matter-model-cover.png` 的原始提示词已从保存的生成记录中找回，且生成记录中的图片与仓库文件的 SHA-256 完全一致。其余图片的生成日期、生成时适用的服务条款，以及参考输入的权利状态仍未核实。不得仅因图片由 AI 生成或存在于仓库中，就推定项目享有排他性版权或不受限制的再利用许可；重新使用前应核实适用的服务条款与权利状态。
 
 ## 六、默认权限与单独声明
 

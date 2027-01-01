@@ -121,6 +121,12 @@ def main() -> None:
             page = page.replace(token, value)
         if re.search(r"\{\{[A-Z_]+\}\}", page):
             raise SystemExit(f"{filename} 生成后仍包含未替换的模板占位符。")
+        if "SPDX-License-Identifier" in page:
+            raise SystemExit(
+                f"{filename} 的生成结果包含文件级 SPDX-License-Identifier；"
+                "混合内容页面只能声明部分程序代码的授权范围，请在 LICENSE-SCOPE.md 中说明，"
+                "不要为整份文件添加文件级 SPDX 许可证标识。"
+            )
 
         target = PAPERS_DIR / filename
         target.write_text(page.rstrip() + "\n", encoding="utf-8", newline="\n")

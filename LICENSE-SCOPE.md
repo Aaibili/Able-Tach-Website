@@ -2,7 +2,7 @@
 
 Copyright © 2026 Aai. All rights reserved. This document may be reproduced and distributed verbatim and in full only when accompanying copies of the GPL-3.0-only-covered program code, solely to explain the scope of that code license. This permission does not allow modification or standalone distribution of this document and does not add conditions to the GPL-covered code.
 
-**Last updated:** 2026-11-07
+**Last updated:** 2027-01-01
 
 [简体中文](#许可证适用范围)
 
@@ -28,16 +28,14 @@ The GPL-3.0-only-licensed program code currently identified in this repository i
 - the homepage stylesheet in `assets/css/homepage.css`;
 - the reusable page template in `page-layouts/article-page.html`;
 - the shared homepage and article-page JavaScript in `assets/js/article-page.js`;
-- the three article-page stylesheets:
+- the following article-page stylesheets:
   - `assets/css/article-pages/time-matter-model.css`;
   - `assets/css/article-pages/olea-1-virus.css`;
-  - `assets/css/article-pages/black-body-organism.css`;
-- the original page-shell program code in these three generated article-page files:
+- the original page-shell program code in the following generated article-page files:
   - `Papers and Achievements/《时间物质理论与演算宇宙模型》.html`;
-  - `Papers and Achievements/《欧油一型病毒研究报告》.html`;
-  - `Papers and Achievements/《黑体生物研究报告》.html`.
+  - `Papers and Achievements/《欧油一型病毒研究报告》.html`.
 
-The listed generated HTML pages contain the reusable page shell and references to separately stored content. The listed source files carry SPDX copyright and GPL-3.0-only identifiers; those identifiers apply to the original program code within the scope described in this document and do not override exclusions for separately stored content or third-party materials. GPL-3.0-only applies to their original program code, not to article prose or other creative content loaded from separate files. The article fragments in `Papers and Achievements/article-content/` are not included in the GPL-3.0-only grant. The metadata files `Papers and Achievements/articles.json` and `Papers and Achievements/papers.json`, as well as the paired `.txt` listing descriptions, are data or display-content files and are not included in the GPL-3.0-only grant by this scope notice. The file extension alone does not determine the license. The workflow file covers the project's own workflow configuration and commands only; GitHub Actions referenced through `uses:` (including `actions/checkout` and `actions/setup-python`) remain third-party components subject to their respective licenses.
+The listed generated HTML pages contain the reusable page shell and references to separately stored content. The listed source files carry SPDX copyright and, where applicable, GPL-3.0-only identifiers; those identifiers apply to the original program code within the scope described in this document and do not override exclusions for separately stored content or third-party materials. A file-level `SPDX-License-Identifier` is retained only on files treated as wholly GPL-covered program or configuration files (`generate_papers_manifest.py`, `generate_article_pages.py`, `.github/workflows/generate-papers-manifest.yml`, `assets/css/homepage.css`, `assets/css/article-pages/time-matter-model.css`, `assets/css/article-pages/olea-1-virus.css`, and `assets/js/article-page.js`). The mixed-content HTML files — `index.html`, `license.html`, `page-layouts/article-page.html`, `Papers and Achievements/《时间物质理论与演算宇宙模型》.html`, and `Papers and Achievements/《欧油一型病毒研究报告》.html` — are intentionally not given a file-level SPDX license identifier, because the declared grant covers only their original program-code portions and not protected visitor-facing wording; their headers carry only an SPDX copyright line and a plain-language scope comment pointing to this document. GPL-3.0-only applies to their original program code, not to article prose or other creative content loaded from separate files. The article fragments in `Papers and Achievements/article-content/` are not included in the GPL-3.0-only grant. The metadata files `Papers and Achievements/articles.json` and `Papers and Achievements/papers.json`, as well as the paired `.txt` listing descriptions, are data or display-content files and are not included in the GPL-3.0-only grant by this scope notice. The file extension alone does not determine the license. The workflow file covers the project's own workflow configuration and commands only; GitHub Actions referenced through `uses:` (including `actions/checkout` and `actions/setup-python`) remain third-party components subject to their respective licenses.
 
 ### Article-specific markup and reusable page code
 
@@ -80,13 +78,18 @@ The root `LICENSE` file contains the full text of the GNU General Public License
 
 Contributors should submit only material they have the right to contribute. Contributions intended to become part of GPL-covered source code should be clearly identified as such. Contributions of articles, images, or other creative content do not automatically become GPL-3.0-only merely because they are submitted to this repository; the applicable terms should be agreed and documented.
 
+The maintainer confirms having the rights and permissions needed to retain and distribute the original program code and written project materials currently covered by this notice, and confirms that other contributors have participated. The Git history currently identifies one additional human author: GitHub account `Lusiyusu666`, commit `51606e0c24a6114114eb8a196dd9508a089a17c7` dated 2026-10-30. That commit made a one-line correction in `index.html` to remove literal escaped newline markers around the publication-data block. This is a record of Git attribution only; it does not independently verify legal identity, copyright ownership, assignment, or the complete list of contributions outside Git history. The maintainer's general confirmation of rights and permissions is recorded above; this Git record is not itself evidence of a copyright assignment or other transfer from the contributor. Any contributor rights not expressly transferred remain unaffected.
+### Historical GPL scope and earlier releases
+
+Earlier Git history contains a generated page shell at `Papers and Achievements/《黑体生物研究报告》.html` with an SPDX `GPL-3.0-only` notice, and the stylesheet `assets/css/article-pages/black-body-organism.css` with an SPDX `GPL-3.0-only` notice. The generated page was present before its removal in commit `5b3d481`; the stylesheet's historical GPL header is visible in commit `6ad6de5`. Those paths are not part of the current GPL-covered file list above. This current scope description does not retroactively revoke or narrow GPL rights already granted to recipients of earlier revisions. Any recipient who received those historical program-code files under GPL-3.0-only retains the rights granted by that license, subject to its terms. The historical article fragment under `Papers and Achievements/article-content/` was separately stored content and is not newly included in the current GPL scope by this historical note.
+
 ---
 
 # 许可证适用范围
 
 版权所有 © 2026 Aai。保留相关权利。本文件仅可为说明 GPL 授权程序代码的范围之目的，在分发该等程序代码时逐字、完整复制和分发。本许可不允许修改本文件或将其作为独立作品单独分发，也不对 GPL 授权代码增加任何条件。
 
-**最后更新日期：** 2026年11月7日
+**最后更新日期：** 2027年1月1日
 
 本文档明确 Able-Tach-Website 中哪些内容采用 GNU GPL v3.0（GPL-3.0-only）授权。
 
@@ -110,16 +113,14 @@ GPL-3.0-only 仅适用于下方逐项列出的文件中属于本项目原创的�
 - 首页样式表 `assets/css/homepage.css`；
 - 可复用页面模板 `page-layouts/article-page.html`；
 - 共享首页与文章页面 JavaScript `assets/js/article-page.js`；
-- 以下三份文章页面样式表：
+- 以下文章页面样式表：
   - `assets/css/article-pages/time-matter-model.css`；
   - `assets/css/article-pages/olea-1-virus.css`；
-  - `assets/css/article-pages/black-body-organism.css`；
-- 以下三篇生成式文章页面文件中的原创页面外壳程序代码：
+- 以下生成式文章页面文件中的原创页面外壳程序代码：
   - `Papers and Achievements/《时间物质理论与演算宇宙模型》.html`；
-  - `Papers and Achievements/《欧油一型病毒研究报告》.html`；
-  - `Papers and Achievements/《黑体生物研究报告》.html`。
+  - `Papers and Achievements/《欧油一型病毒研究报告》.html`。
 
-上述生成的 HTML 页面包含可复用的页面外壳，以及指向独立存储文章内容的引用。列明的源文件带有 SPDX 版权及 GPL-3.0-only 标识；该标识仅适用于本文件所界定的原创程序代码，不覆盖另行存储的内容或第三方材料。GPL-3.0-only 仅适用于其中的原创程序代码，不适用于从独立文件加载的文章正文或其他创作性内容。`Papers and Achievements/article-content/` 目录中的文章内容片段不纳入 GPL-3.0-only 授权范围。`Papers and Achievements/articles.json`、`Papers and Achievements/papers.json` 以及用于首页列表展示的同名 `.txt` 简介文件，属于数据或展示内容文件，本范围说明不将其纳入 GPL-3.0-only。不能仅凭文件扩展名判断许可证。工作流文件仅覆盖项目自行编写的工作流配置和命令；通过 `uses:` 引用的 GitHub Actions（包括 `actions/checkout` 和 `actions/setup-python`）仍属于第三方组件，适用各自的许可证。
+上述生成的 HTML 页面包含可复用的页面外壳，以及指向独立存储文章内容的引用。列明的源文件带有 SPDX 版权标识，并按情况带有 GPL-3.0-only 标识；该标识仅适用于本文件所界定的原创程序代码，不覆盖另行存储的内容或第三方材料。文件级 `SPDX-License-Identifier` 仅保留在整体视为 GPL 覆盖的程序或配置文件上（`generate_papers_manifest.py`、`generate_article_pages.py`、`.github/workflows/generate-papers-manifest.yml`、`assets/css/homepage.css`、`assets/css/article-pages/time-matter-model.css`、`assets/css/article-pages/olea-1-virus.css` 和 `assets/js/article-page.js`）。混合内容的 HTML 文件——`index.html`、`license.html`、`page-layouts/article-page.html`、`Papers and Achievements/《时间物质理论与演算宇宙模型》.html` 和 `Papers and Achievements/《欧油一型病毒研究报告》.html`——有意不添加文件级 SPDX 许可证标识，因为所声明的授权仅覆盖其中的原创程序代码部分，不覆盖受保护的面向访问者展示的文字；这些文件的文件头只保留 SPDX 版权行和指向本文件的通俗范围说明注释。GPL-3.0-only 仅适用于其中的原创程序代码，不适用于从独立文件加载的文章正文或其他创作性内容。`Papers and Achievements/article-content/` 目录中的文章内容片段不纳入 GPL-3.0-only 授权范围。`Papers and Achievements/articles.json`、`Papers and Achievements/papers.json` 以及用于首页列表展示的同名 `.txt` 简介文件，属于数据或展示内容文件，本范围说明不将其纳入 GPL-3.0-only。不能仅凭文件扩展名判断许可证。工作流文件仅覆盖项目自行编写的工作流配置和命令；通过 `uses:` 引用的 GitHub Actions（包括 `actions/checkout` 和 `actions/setup-python`）仍属于第三方组件，适用各自的许可证。
 
 ### 文章专属标记与可复用页面程序代码的区别
 
@@ -160,3 +161,8 @@ GPL-3.0-only 仅适用于下方逐项列出的文件中属于本项目原创的�
 ## 五、贡献
 
 贡献者应仅提交其有权贡献的材料。对 GPL 授权源代码的贡献，应明确标识。文章、图片或其他创作性内容不会仅因被提交到本仓库就自动采用 GPL-3.0-only；相关授权条件应事先协商并记录。
+
+维护者确认，自己拥有保留和分发本说明当前覆盖的原创程序代码及文字材料所需的权利或授权，并确认项目还存在其他贡献者。当前 Git 历史中可识别的一位额外人工贡献者是 GitHub 账户 `Lusiyusu666`，其提交 `51606e0c24a6114114eb8a196dd9508a089a17c7` 的日期为 2026 年 10 月 30 日。该提交只对 `index.html` 做了一行修正，移除了成果数据块前后用于换行的字面转义标记。此处仅记录 Git 署名信息，并不单独证明其法律身份、版权归属、权利转让情况，也不构成 Git 历史之外的完整贡献者名单。维护者对权利或授权的总体确认已在前文记录；本 Git 记录本身不构成贡献者签署的版权转让或其他权利转移文件。未明确转让的贡献者权利仍不受影响。
+### 历史 GPL 范围与早期版本
+
+Git 历史中的早期版本曾包含生成页面外壳 `Papers and Achievements/《黑体生物研究报告》.html`，其文件头带有 SPDX `GPL-3.0-only` 声明；样式表 `assets/css/article-pages/black-body-organism.css` 也带有 SPDX `GPL-3.0-only` 声明。该生成页面在提交 `5b3d481` 删除前仍存在；该样式表的历史 GPL 文件头可在提交 `6ad6de5` 中查见。上述路径不属于本文件当前列出的 GPL 授权文件范围。本次当前范围说明不追溯撤销或缩小早期版本已经授予接收者的 GPL 权利。曾经依 GPL-3.0-only 收到上述历史程序代码文件的接收者，仍可在遵守该许可证条款的前提下行使其已经取得的权利。历史版本中的 `Papers and Achievements/article-content/` 文章片段属于单独存储的内容；本段历史说明不会将其新纳入当前 GPL 授权范围。

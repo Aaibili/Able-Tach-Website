@@ -12,7 +12,7 @@ Copyright © 2026 Aai. All rights reserved where applicable. This document may b
 
 **Research · Reading · Reflection**
 
-Able-Tach-Website is the source repository for Tianyuan Research Institute, an academic-themed static website dedicated to exploring astronomy, biology, and related fields of knowledge.
+Able-Tach-Website is the source repository for the Tianyuan Research Institute-themed website. Tianyuan Research Institute is a fictional research-institute setting for this academic-style static site, which explores astronomy, biology, and related fields of knowledge.
 
 The project combines a clean academic design with research-oriented pages, articles, and creative works. It provides a simple, adaptable framework for presenting research materials and ideas on the web.
 
@@ -129,11 +129,11 @@ AI-generated materials may be subject to additional terms or limitations dependi
 
 ### Name and Branding
 
-The project name **Able-Tach-Website**, the website name **Tianyuan Research Institute (田园研究所)**, and associated logos, icons, and other identifying brand assets are not automatically licensed under GPL-3.0-only. Do not use them in a way that falsely implies official affiliation, endorsement, or authorization.
+The project name **Able-Tach-Website**, the website name **Tianyuan Research Institute (田园研究所)**, and associated logos, icons, and other identifying brand assets are not automatically licensed under GPL-3.0-only. The maintainer has expressly permitted others to use these names and associated brand materials under a separate permission; its detailed conditions are described in [`CONTENT-LICENSE.md`](CONTENT-LICENSE.md). Do not imply official affiliation, endorsement, or authorization that does not exist, and do not infer unconfirmed commercial, modification, sublicensing, or attribution terms.
 
 ### Third-Party Materials
 
-The current browser-facing site does not load externally hosted fonts, JavaScript libraries, CSS frameworks, or remote image assets. The GitHub Actions workflow references `actions/checkout@v4` and `actions/setup-python@v5`; these are third-party workflow dependencies, not website runtime dependencies. Their upstream repositories identify them as MIT-licensed. The seven local image files are listed in [`ASSET-SOURCES.md`](ASSET-SOURCES.md); the project maintainer has confirmed that they are AI-generated and the generation service is recorded for each image, while generation dates, applicable service terms, and prompt or reference-input rights remain unrecorded. Verify those rights before reuse.
+The current browser-facing site does not load externally hosted fonts, JavaScript libraries, CSS frameworks, or remote image assets. The GitHub Actions workflow references `actions/checkout@v4` and `actions/setup-python@v5`; these are third-party workflow dependencies, not website runtime dependencies. Their upstream repositories identify them as MIT-licensed. The six local AI-generated images and their hashes, services, and available prompt provenance are listed in [`ASSET-SOURCES.md`](ASSET-SOURCES.md). The maintainer supplied the prompt and a date of October 17 (year not confirmed) for `hero1.png`; the prompt for `time-matter-model-cover.png` has been recovered and its source image hash matches the repository file. Other generation dates, applicable service terms, and reference-input rights remain unverified. Verify applicable rights before reuse.
 
 ## Disclaimer
 

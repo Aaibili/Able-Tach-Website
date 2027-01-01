@@ -4,7 +4,7 @@
 
 **语言：** 简体中文
 
-**最后核对：** 2026-11-08
+**最后核对：** 2027-01-01
 
 **版权声明：** Copyright © 2026 Aai. All rights reserved where applicable. 本指南不属于 `CONTENT-LICENSE.md` 第六节列出的五份文档，也不适用该节的特别复制许可。本文件不另行授予复制、修改或分发本指南的许可。README 中的链接仅用于指引，不构成授权。
 
@@ -32,7 +32,15 @@
 | Papers and Achievements/articles.json、papers.json、配套 .txt | 文章元数据、首页清单及展示简介；当前范围说明不将其纳入 GPL-3.0-only |
 | page-layouts/article-page.html、assets/js/article-page.js、生成脚本和列明的样式表 | 可复用页面程序代码；是否属于 GPL 范围以 LICENSE-SCOPE.md 的逐项清单为准 |
 
-**署名与名称：** 当前公开版权署名为创作者使用的笔名 **Aai**，它不是独立法人或组织；“田园研究所”是网站名称，不是权利主体的法定名称。不得擅自把网站名称写成版权所有者，也不得擅自将 Aai 改成其他个人或法律主体。需要变更署名时，先向维护者确认，再同步相关文件。
+**署名与名称：** 当前公开版权署名为创作者使用的笔名 **Aai**，它不是独立法人或组织；“田园研究所”是网站名称，不是权利主体的法定名称。维护者确认自己拥有当前项目原创程序代码和文字材料所需的权利或授权，同时确认还有其他贡献者。Git 历史中可识别的一位额外人工贡献者是 GitHub 账户 **Lusiyusu666**，提交 `51606e0c24a6114114eb8a196dd9508a089a17c7`（2026年10月30日）对 `index.html` 中成果数据块前后的错误换行标记做了一行修正。Git 署名不等同于版权转让或完整贡献者名单；相关事实以维护者确认及具体贡献记录为准。不得擅自把网站名称写成版权所有者，也不得擅自将 Aai 改成其他个人或法律主体。
+
+**品牌使用许可：** 维护者已明确允许他人使用项目名称、网站名称以及相关 Logo、图标和品牌识别素材。该许可独立于 GPL-3.0-only；具体商业用途、修改、再许可、单独再分发、署名要求及期限尚未进一步明确。对外说明时不得擅自扩写未确认的许可条件，也不得暗示不存在的官方关联或背书。正式说明见 CONTENT-LICENSE.md 第四节。
+
+**历史 GPL 范围：** 早期 Git 版本曾将生成页面 `Papers and Achievements/《黑体生物研究报告》.html` 和样式表 `assets/css/article-pages/black-body-organism.css` 标记为 GPL-3.0-only。它们已不在当前文件树及当前范围清单中，但不得据此声称早期版本已授予的 GPL 权利被撤销。详细历史记录见 LICENSE-SCOPE.md。
+
+**尚未上传的演示目录：** 维护者目前没有将本地 `remotion-demo/` 目录上传或纳入网站仓库分发的计划。不得将网站的 GPL 范围自动套用到该本地目录；如将来改变计划，应先单独审查参考视频、素材、Remotion/React 依赖与分发许可。
+
+**法律文本审核状态：** 维护者确认，网站免责声明的适用法律、管辖法院、联系邮箱、巧合声明及责任限制尚未经过中国或其他目标辖区律师审核。不得将现有免责声明描述为已经过律师审查或保证在所有目标辖区均有效。
 
 **五份文档的特殊复制许可：** 当前 CONTENT-LICENSE.md 第六节明确列出 README.md、README.zh-CN.md、LICENSE-SCOPE.md、CONTENT-LICENSE.md、ASSET-SOURCES.md。Aai 对这五份文档的特别许可，是在分发 GPL-3.0-only 授权程序代码时逐字、完整地随附分发；该许可不允许修改这五份文档，也不允许将它们作为独立作品单独分发。本维护指南**不在这五份文档名单内**。不得擅自把本指南或其他新文档加入名单，除非维护者明确决定并同步修改正式授权说明。
 
@@ -73,7 +81,7 @@
    - 新增文章的生成页面包含可复用页面外壳程序代码。按照当前项目的范围安排，如该生成页面继续纳入 GPL，应把它的确切路径加入英文和中文的生成文章页面清单；
    - 新增的原创文章页面样式表若按当前安排采用 GPL，也要把确切路径加入英文和中文的样式表清单；
    - articles.json、papers.json 和配套 .txt 是元数据或展示内容，不要仅因生成流程需要就加入 GPL 清单。
-6. 文件头中的 SPDX-License-Identifier: GPL-3.0-only 必须与范围清单相符。不要给文章正文片段、图片或其他未纳入范围的内容文件随意添加 GPL 标识。
+6. 文件头中的 SPDX-License-Identifier: GPL-3.0-only 必须与范围清单相符。不要给文章正文片段、图片或其他未纳入范围的内容文件随意添加 GPL 标识。只有整体属于 GPL 覆盖的程序或配置文件，才可保留文件级 SPDX-License-Identifier；若一个文件同时包含 GPL 覆盖的程序代码和受保护的面向访客文案（例如 index.html、license.html、page-layouts/article-page.html 以及生成的文章页面），不要添加文件级 SPDX-License-Identifier，因为该标识表示整份文件均按该许可证授权。此类混合文件应只保留 SPDX 版权行和指向 LICENSE-SCOPE.md 的通俗说明注释，并在 LICENSE-SCOPE.md 中写清授权范围；不要用 SPDX 文件级元数据假装表达“仅部分授权”。
 7. 检查“新增代码只有在明确列入范围或有清晰文件级许可声明后才适用 GPL”的规则没有被无意改变。
 
 ### 第四步：同步 CONTENT-LICENSE.md
@@ -204,7 +212,7 @@ assets/css/article-pages/new-research-topic.css
 - 优先沿用现有文章页面的字号、间距、颜色、表格和图片适配方式。
 - 不要无故复制整套首页样式或引入外部依赖。
 - 检查窄屏布局，尤其是标题、元数据、表格、图片、导航及固定页眉。
-- 当前三篇文章样式表均在 LICENSE-SCOPE.md 中逐项列为 GPL-3.0-only 程序代码；新增原创文章样式表时，应按同一项目安排更新该文件的英文和中文清单。
+- 当前列入 LICENSE-SCOPE.md 的文章样式表均按 GPL-3.0-only 程序代码处理；新增原创文章样式表时，应按同一项目安排更新该文件的英文和中文清单。
 
 ### 第五步：在 articles.json 登记元数据
 
@@ -270,10 +278,9 @@ generate_papers_manifest.py 会扫描 Papers and Achievements/ 根目录下的 H
 1. 将新生成页面的**确切路径**加入 LICENSE-SCOPE.md 英文和中文两处“生成文章页面”列表，说明纳入的是页面外壳中的原创程序代码。
 2. 将新建的原创文章 CSS 文件确切路径加入英文和中文的文章样式表列表。
 3. 不要把文章正文片段、文章图片、articles.json、papers.json 或同名 TXT 简介仅凭扩展名或生成关系加入 GPL 清单。
-4. 检查文件头 SPDX 标识与正式范围清单相符。生成器生成的页面外壳应沿用模板中的 SPDX 声明；文章正文片段不应因为被页面加载就自动添加 GPL 声明。
+4. 检查文件头标记与正式范围清单相符。生成器生成的混合 HTML 页面应沿用模板中的 SPDX 版权行和指向 LICENSE-SCOPE.md 的范围说明注释，不得添加文件级 SPDX-License-Identifier；页面中的原创程序代码仍按 LICENSE-SCOPE.md 列明的范围适用 GPL-3.0-only。文章正文片段不应因为被页面加载就自动添加 GPL 声明。
 
 ### 第九步：运行生成器（按顺序）
-
 在仓库根目录执行：
 
     python generate_article_pages.py
@@ -310,8 +317,7 @@ generate_papers_manifest.py 会扫描 Papers and Achievements/ 根目录下的 H
 - 仓库的 .github/workflows/generate-papers-manifest.yml 在推送到 main 时运行，也支持手动触发。
 - 当前工作流依次运行 generate_article_pages.py 和 generate_papers_manifest.py，然后只暂存指定的生成页面和 papers.json；若生成结果有变化，会由 GitHub Actions 机器人创建提交并推送。
 - **人工提交前检查新文件是否已纳入暂存。** 新建文件不会因为被 README 链接或被本地页面引用就自动进入提交。首次将本维护指南 `MAINTENANCE-GUIDE.zh-CN.md` 和许可证阅读页 `license.html` 纳入版本控制时，应特别确认二者均已暂存并进入提交。暂存时逐个指定需要提交的文件；随后检查 `git status --short`、`git diff --cached --name-only` 和 `git diff --cached --stat`，确认所有预期的新文件均已列入、没有遗漏，也没有误暂存无关内容。若维护指南没有进入提交，README 中的链接在 GitHub 上会指向不存在的文件。
-- **新增文章时必须同步更新工作流的暂存列表。** 当前 `.github/workflows/generate-papers-manifest.yml` 在 `git add` 命令中逐项写死了生成页面路径（目前为三篇文章），并非自动发现所有新页面。新增文章后，应将新生成 HTML 的确切路径加入该命令，并核对列表与 `articles.json` 中的文章及实际生成文件一致；否则生成器即使成功，新页面也可能不会被 GitHub Actions 提交。不要未经检查就改用宽泛通配符，以免把草稿或非发布文件加入提交。
-- 工作流会跳过由 github-actions[bot] 发起的生成提交，避免重复触发生成循环。
+- **新增文章时必须同步更新工作流的暂存列表。** 当前 `.github/workflows/generate-papers-manifest.yml` 在 `git add` 命令中逐项写死了生成页面路径（目前为两篇文章），并非自动发现所有新页面。新增文章后，应将新生成 HTML 的确切路径加入该命令，并核对列表与 `articles.json` 中的文章及实际生成文件一致；否则生成器即使成功，新页面也可能不会被 GitHub Actions 提交。不要未经检查就改用宽泛通配符，以免把草稿或非发布文件加入提交。
 - 本地预先运行生成器并检查结果，可以减少工作流产生意外差异的风险。推送后仍应查看 GitHub Actions 的实际运行结果，不要仅凭本地通过就声称云端部署成功。
 - 若网站托管平台由 GitHub 推送触发部署，还应在平台侧确认实际部署状态；不要把 GitHub Actions 生成成功等同于网站部署成功。
 
