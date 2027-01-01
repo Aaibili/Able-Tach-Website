@@ -232,7 +232,7 @@ h1 {
 }
 
 /* Research topics: ruled columns */
-.topic-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--line); }
+.topic-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); }
 .topic { padding: 19px 18px 6px 0; }
 .topic + .topic { padding-left: 19px; border-left: 1px solid var(--line); }
 .topic h3 { margin: 0 0 8px; font-size: 15px; font-weight: 600; }
