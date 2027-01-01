@@ -18,15 +18,6 @@
       "contentNature": "fictional",
       "contentFile": "article-content/olea-1-virus.html",
       "stylesheet": "../assets/css/article-pages/olea-1-virus.css"
-    },
-    {
-      "id": "black-body-organism",
-      "file": "《黑体生物研究报告》.html",
-      "title": "黑体生物研究报告 - 田园研究所",
-      "description": "黑体生物研究报告 · 基于李文亚黑体生物理论的系统性研究",
-      "contentNature": "fictional",
-      "contentFile": "article-content/black-body-organism.html",
-      "stylesheet": "../assets/css/article-pages/black-body-organism.css"
     }
   ]
 }
